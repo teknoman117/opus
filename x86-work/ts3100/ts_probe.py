@@ -7,7 +7,7 @@ Usage: ts_probe.py <86Box> <command>...
 import os
 import sys
 
-sys.path.insert(0, os.path.expanduser("~/Projects/386ex-dma-dos"))
+sys.path.insert(0, os.path.expanduser("~/workspaces/retrocomputing/.claude/skills/386ex-dma-tests/scripts"))
 from tsvm import TsVm  # noqa: E402
 
 vm = TsVm(sys.argv[1])
