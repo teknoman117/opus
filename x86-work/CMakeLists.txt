@@ -70,7 +70,7 @@ else()
 endif()
 
 # RSBENCH: OPUS4DOS's resampler (src/resample.c of an OPUS4DOS checkout), on its own.
-set(OPUS4DOS_DIR "$ENV{HOME}/Projects/opus4dos" CACHE PATH "An OPUS4DOS checkout, for RSBENCH")
+set(OPUS4DOS_DIR "$ENV{HOME}/workspaces/retrocomputing/common/opus4dos" CACHE PATH "An OPUS4DOS checkout, for RSBENCH")
 if(EXISTS "${OPUS4DOS_DIR}/src/resample.c")
     add_executable(rsbench src/rsbench.c "${OPUS4DOS_DIR}/src/resample.c")
     target_include_directories(rsbench PRIVATE "${OPUS4DOS_DIR}/src")
