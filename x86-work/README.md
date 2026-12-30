@@ -1,7 +1,7 @@
 # libopus for x86 DOS machines: CPU-specific decoders
 
 This is a libopus clone for decoders tuned to particular x86 generations, for OPUS4DOS
-(`~/Projects/opus4dos`, which builds stock libopus 1.6.1 from its submodule). Each generation's
+(`~/workspaces/retrocomputing/common/opus4dos`, which builds stock libopus 1.6.1 from its submodule). Each generation's
 work is a branch on v1.6.1, so it stays a short, readable series of commits on libopus. Notes,
 tools and measurements are in `x86-work/` (this folder).
 
@@ -36,11 +36,11 @@ in DOSBox (correctness, not speed), `run386.py` on an emulated 386SX-25 (86Box, 
 functions, `compare.py` gives one WAV's SNR against another. Test streams go in
 `x86-work/media`, which isn't in git (they're made from commercial recordings).
 
-OPUS4DOS (`~/Projects/opus4dos`) can take a branch too. Its `external/opus` comes from the same
+OPUS4DOS (`~/workspaces/retrocomputing/common/opus4dos`) can take a branch too. Its `external/opus` comes from the same
 fork (github.com/teknoman117/opus), where this is `386-dos` (and the 486 work `486-dos`): check
 one out there (`git fetch origin 386-dos && git checkout FETCH_HEAD`) and define
-`OPUS_X86_386_ASM` in its config.h. Locally the branches are `~/Projects/opus-x86-386` and its
-worktree `~/Projects/opus-x86-486`.
+`OPUS_X86_386_ASM` in its config.h. Locally the branches are worktrees of
+`~/workspaces/retrocomputing/common/opus`: `worktrees/opus-386-dos` and `worktrees/opus-486-dos` there.
 
 ## dos386: what's there
 
