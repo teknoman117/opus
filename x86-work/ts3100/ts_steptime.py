@@ -10,7 +10,7 @@ import os
 import sys
 import time
 
-sys.path.insert(0, os.path.expanduser("~/Projects/386ex-dma-dos"))
+sys.path.insert(0, os.path.expanduser("~/workspaces/retrocomputing/.claude/skills/386ex-dma-tests/scripts"))
 import tsvm  # noqa: E402
 
 vm = tsvm.TsVm(sys.argv[1])

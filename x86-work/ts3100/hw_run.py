@@ -17,7 +17,7 @@ import time
 
 import serial
 
-sys.path.insert(0, os.path.expanduser("~/Projects/386ex-dma-dos/hw"))
+sys.path.insert(0, os.path.expanduser("~/workspaces/retrocomputing/.claude/skills/386ex-dma-tests/scripts/hw"))
 from hwcon import Console  # noqa: E402
 
 args = sys.argv[1:]

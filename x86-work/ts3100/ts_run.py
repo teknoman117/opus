@@ -13,7 +13,7 @@ with DSZ over COM1, then runs each command and prints the console.
 import os
 import sys
 
-sys.path.insert(0, os.path.expanduser("~/Projects/386ex-dma-dos"))
+sys.path.insert(0, os.path.expanduser("~/workspaces/retrocomputing/.claude/skills/386ex-dma-tests/scripts"))
 import tsvm  # noqa: E402
 
 args = sys.argv[1:]
