@@ -1,4 +1,5 @@
 ; SPDX-License-Identifier: BSD-3-Clause
+; Copyright (c) 2026 Nathan Lewis
 ; The kiss FFT's radix-3, -4 and -5 butterflies (celt/kiss_fft.c) for the 486's x87, float
 ; build, with OpenWatcom's register calling convention (declared in float_x87.h):
 ;

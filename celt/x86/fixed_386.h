@@ -1,4 +1,5 @@
 /* SPDX-License-Identifier: BSD-3-Clause */
+/* Copyright (c) 2026 Nathan Lewis */
 /* Fixed-point multiplies for the 386, with OpenWatcom.
 
    A 386 has no fast 64-bit type, so fixed_generic.h splits these multiplies

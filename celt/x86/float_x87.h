@@ -1,7 +1,8 @@
 /* SPDX-License-Identifier: BSD-3-Clause */
+/* Copyright (c) 2026 Nathan Lewis */
 /* The float decoder's x87 routines (float_x87.asm, kiss_fft_x87.asm), for OpenWatcom's register
    calling convention: arguments in EAX, EDX, EBX, ECX, ESI, EDI, in that order. OPUS_X87_ASM
-   (x86-work's X86_FLOAT build) turns them on. */
+   turns them on, in a float build. */
 #ifndef FLOAT_X87_H
 #define FLOAT_X87_H
 

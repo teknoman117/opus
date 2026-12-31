@@ -1,6 +1,7 @@
 /* SPDX-License-Identifier: BSD-3-Clause */
+/* Copyright (c) 2026 Nathan Lewis */
 /* silk_LPC_analysis_filter()'s FIR sums for the 386, with OpenWatcom.
-   Written by gen_lpc_analysis_386.py.
+   Generated code.
 
    Each tap is a 16-bit IMUL of the input sample by the Q12 coefficient
    into DX:AX, added into a 32-bit sum kept in CX:BX with ADD/ADC: the

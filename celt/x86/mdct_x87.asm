@@ -1,4 +1,5 @@
 ; SPDX-License-Identifier: BSD-3-Clause
+; Copyright (c) 2026 Nathan Lewis
 ; clt_mdct_backward_c()'s three loops (celt/mdct.c), float build, for the 486's x87, with
 ; OpenWatcom's register calling convention: each takes a pointer to its parameters (struct
 ; mdct_x87_args in float_x87.h) in EAX. Each product is formed from memory operands (FMUL m32,

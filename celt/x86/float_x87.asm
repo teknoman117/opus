@@ -1,4 +1,5 @@
 ; SPDX-License-Identifier: BSD-3-Clause
+; Copyright (c) 2026 Nathan Lewis
 ; The float decoder's output path for the 486's x87, with OpenWatcom's register calling
 ; convention (declared in float_x87.h). NASM, OMF (-f obj).
 ;
